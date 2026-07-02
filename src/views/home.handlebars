@@ -1,0 +1,23 @@
+<main class="container">
+  <header class="page-header">
+    <h1>Lista de productos</h1>
+    <p class="subtitle">Vista estática renderizada con Handlebars (sin websockets).</p>
+  </header>
+
+  {{#if products.length}}
+    <ul class="product-list">
+      {{#each products}}
+        <li class="product-card">
+          <h2>{{this.title}}</h2>
+          <p class="description">{{this.description}}</p>
+          <p class="price">${{this.price}}</p>
+          <span class="meta">Código: {{this.code}} · Stock: {{this.stock}} · Categoría: {{this.category}}</span>
+        </li>
+      {{/each}}
+    </ul>
+  {{else}}
+    <p class="empty">Todavía no hay productos cargados.</p>
+  {{/if}}
+
+  <a class="link" href="/realtimeproducts">Ir a productos en tiempo real &rarr;</a>
+</main>

@@ -1,0 +1,27 @@
+{
+  "name": "segunda-entrega-backend",
+  "version": "2.0.0",
+  "description": "Segunda entrega - Programación Backend I - Servidor Express con Handlebars y Socket.io para gestión de productos en tiempo real",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "api",
+    "backend",
+    "handlebars",
+    "socket.io",
+    "websockets"
+  ],
+  "author": "Agustín Idoyaga Molina",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-handlebars": "^9.0.1",
+    "socket.io": "^4.8.3"
+  }
+}
